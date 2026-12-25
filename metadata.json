@@ -1,0 +1,8 @@
+{
+  "name": "Remix HALİME KESKİN",
+  "description": "HALİME KESKİN — Uluslararası lüks moda, haute couture, gelinlik, abiye, hazır giyim, dış giyim ve aksesuar e-ticaret platformu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
